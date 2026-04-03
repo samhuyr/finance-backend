@@ -7,7 +7,7 @@ and role-based access control.
 - Node.js + Express
 - SQLite (better-sqlite3)
 - JWT authentication
-- Zod validation
+- Zod validationgit push -u origin main
 
 ## Setup & Run
 
