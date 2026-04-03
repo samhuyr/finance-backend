@@ -1,0 +1,5 @@
+cat > .gitignore << 'EOF'
+node_modules/
+finance.db
+.env
+EOF
